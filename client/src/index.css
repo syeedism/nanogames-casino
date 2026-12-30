@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background:#0b0e14; }
+::-webkit-scrollbar { width:6px; height:6px; }
+::-webkit-scrollbar-thumb { background:#2a2f3a; border-radius:3px; }
+input,select { background:#151922; border:1px solid #2a2f3a; color:#e5e7eb; padding:6px 10px; border-radius:6px; }
+button { cursor:pointer; }
+.card { background:#151922; border:1px solid #2a2f3a; border-radius:12px; }
